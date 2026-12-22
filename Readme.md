@@ -18,7 +18,7 @@ Bengaluru CoderScope is a Python-based data analysis project that explores socia
 ## Project Files
 - `bangalore.ipynb` – Jupyter Notebook containing the data analysis.
 - `data.json` – Dataset file.
-- `initial.txt` – Initial data file.
+- `initialdata.txt` – Initial data file.
 - `finaldata.txt` – Final processed data file.
 
 ## Analysis
